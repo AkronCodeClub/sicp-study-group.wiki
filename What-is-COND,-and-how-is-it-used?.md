@@ -4,6 +4,8 @@ This syntax in Project 0 threw me at first:
           ((= c (- d 5)) (+ c d))
           (else (abs (- c d))))
 
+It's a shorter alternative to multiple nested `if/else` statements.
+
 Basically, it's equivalent to:
 
     if (c is greater than or equal to 2)
@@ -13,3 +15,5 @@ Basically, it's equivalent to:
                 then (c + d)
                 else
                     absolute value of (c - d)
+
+You can [read more here](http://www.cs.nyu.edu/courses/summer06/G22.2110-001/web/lectures/lec01-scheme.txt). _(the syntax in the linked article is slightly different... different flavor or Scheme?)_
